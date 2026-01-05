@@ -1,0 +1,121 @@
+@import '@/styles/variables';
+@import '@/styles/mixins';
+
+.about {
+  padding: $spacing-xl 0;
+  min-height: 100vh;
+  @include flex-center;
+
+  &__header {
+    text-align: center;
+    margin-bottom: $spacing-xl;
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: $spacing-sm;
+      color: $text-header;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 1.25rem;
+      color: $text-secondary;
+    }
+  }
+
+  &__content {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  &__card {
+    background: $bg-card;
+    border-radius: $radius-lg;
+    padding: $spacing-xl;
+    box-shadow: $shadow-lg;
+    border: 2px solid rgba(67, 86, 99, 0.08);
+    
+    .card-header {
+      text-align: center;
+      margin-bottom: $spacing-lg;
+      padding-bottom: $spacing-md;
+      border-bottom: 2px solid $primary;
+      
+      h2 {
+        font-size: 1.75rem;
+        color: $text-primary;
+        margin-bottom: $spacing-xs;
+        font-weight: 600;
+      }
+      
+      .specialty {
+        background: $primary;
+        color: $text-primary;
+        padding: $spacing-xs $spacing-md;
+        border-radius: $radius-sm;
+        font-size: 0.875rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+    }
+    
+    .intro {
+      margin-bottom: $spacing-lg;
+      
+      p {
+        font-size: 1.125rem;
+        line-height: 1.6;
+        color: $text-primary;
+        text-align: center;
+      }
+    }
+    
+    .tech-stack {
+      margin-bottom: $spacing-lg;
+      
+      h3 {
+        color: $primary;
+        font-size: 1.125rem;
+        margin-bottom: $spacing-md;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      
+      .tech-list {
+        list-style: none;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: $spacing-sm;
+        
+        li {
+          padding: $spacing-sm;
+          background: rgba(163, 176, 135, 0.05);
+          border-radius: $radius-sm;
+          border-left: 3px solid $primary;
+          color: $text-primary;
+          font-weight: 500;
+          
+          .highlight {
+            color: $primary;
+            font-weight: 600;
+          }
+        }
+      }
+    }
+    
+    .experience {
+      p {
+        font-size: 1rem;
+        line-height: 1.7;
+        color: $text-secondary;
+        
+        .highlight {
+          color: $primary;
+          font-weight: 600;
+        }
+      }
+    }
+  }
+}

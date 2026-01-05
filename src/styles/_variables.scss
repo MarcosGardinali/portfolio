@@ -1,0 +1,41 @@
+// Colors - Nova paleta profissional
+$primary: #A3B087;     // Cor de destaque/ações
+$secondary: #435663;   // Elementos estruturais/UI secundária
+$accent: #313647;      // Texto principal e headings
+$light: #FFF8D4;       // Cor base/background principal
+
+$success: #A3B087;
+$warning: #f59e0b;
+$error: #ef4444;
+
+$text-primary: #313647;    // Texto principal e headings
+$text-secondary: #435663;  // Texto secundário
+$text-light: rgba(49, 54, 71, 0.7);
+$text-header: #313647;     // Headers
+
+$bg-primary: #FFF8D4;      // Background geral
+$bg-secondary: #ffffff;    // Cards e elementos destacados
+$bg-dark: #435663;         // Navbar, footer
+$bg-card: #ffffff;         // Cards
+
+// Spacing
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 1.5rem;
+$spacing-lg: 2rem;
+$spacing-xl: 3rem;
+
+// Breakpoints
+$mobile: 768px;
+$tablet: 1024px;
+$desktop: 1280px;
+
+// Shadows
+$shadow-sm: 0 1px 2px 0 rgba(67, 86, 99, 0.05);
+$shadow-md: 0 4px 6px -1px rgba(67, 86, 99, 0.1);
+$shadow-lg: 0 10px 15px -3px rgba(67, 86, 99, 0.1);
+
+// Border radius
+$radius-sm: 0.375rem;
+$radius-md: 0.5rem;
+$radius-lg: 0.75rem;

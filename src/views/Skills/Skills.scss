@@ -1,0 +1,100 @@
+@import '@/styles/variables';
+@import '@/styles/mixins';
+
+.skills {
+  padding: $spacing-xl 0;
+  min-height: 100vh;
+
+  &__header {
+    text-align: center;
+    margin-bottom: $spacing-xl;
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: $spacing-sm;
+      color: $text-header;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 1.25rem;
+      color: $text-secondary;
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-xl;
+  }
+}
+
+.skill-category {
+  @include card;
+  background: $bg-secondary;
+
+  h2 {
+    margin-bottom: $spacing-lg;
+    color: $primary;
+    text-align: center;
+    font-size: 1.75rem;
+  }
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: $spacing-lg;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skill-item {
+  text-align: center;
+  padding: $spacing-lg;
+  border-radius: $radius-lg;
+  background: $bg-primary;
+  border: 2px solid rgba(67, 86, 99, 0.1);
+  transition: all 0.3s ease;
+  box-shadow: $shadow-sm;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: $shadow-lg;
+    border-color: $secondary;
+  }
+
+  .skill-icon {
+    margin-bottom: $spacing-md;
+    @include flex-center;
+    
+    img {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+    }
+  }
+
+  h3 {
+    margin-bottom: $spacing-md;
+    color: $text-primary;
+    font-size: 1.25rem;
+  }
+
+  .skill-description {
+    background: rgba(163, 176, 135, 0.05);
+    padding: $spacing-md;
+    border-radius: $radius-md;
+    border-left: 4px solid $primary;
+    
+    p {
+      color: $text-secondary;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      text-align: left;
+      margin: 0;
+    }
+  }
+}

@@ -1,0 +1,59 @@
+@import '@/styles/variables';
+@import '@/styles/mixins';
+
+.home {
+  min-height: 100vh;
+}
+
+.hero {
+  @include flex-center;
+  min-height: 80vh;
+  background: linear-gradient(135deg, $secondary 0%, $primary 100%);
+  color: $bg-primary;
+  text-align: center;
+
+  &__content {
+    max-width: 600px;
+  }
+
+  &__title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: $spacing-sm;
+    
+    @include mobile {
+      font-size: 2rem;
+    }
+  }
+
+  &__subtitle {
+    font-size: 1.5rem;
+    margin-bottom: $spacing-md;
+    opacity: 0.9;
+    
+    @include mobile {
+      font-size: 1.25rem;
+    }
+  }
+
+  &__description {
+    font-size: 1.125rem;
+    margin-bottom: $spacing-xl;
+    opacity: 0.8;
+    
+    @include mobile {
+      font-size: 1rem;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    gap: $spacing-md;
+    justify-content: center;
+    
+    @include mobile {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+}

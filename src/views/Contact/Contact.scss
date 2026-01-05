@@ -1,0 +1,140 @@
+@import '@/styles/variables';
+@import '@/styles/mixins';
+
+.contact {
+  padding: $spacing-xl 0;
+  min-height: 100vh;
+
+  &__header {
+    text-align: center;
+    margin-bottom: $spacing-xl;
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: $spacing-sm;
+      color: $text-header;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 1.25rem;
+      color: $text-secondary;
+    }
+  }
+
+  &__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: $spacing-xl;
+
+    @include tablet {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+.contact-info {
+  @include card;
+  background: $bg-secondary;
+  border: 2px solid $light;
+
+  h2 {
+    margin-bottom: $spacing-lg;
+    color: $primary;
+  }
+}
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-lg;
+}
+
+.contact-method {
+  display: flex;
+  align-items: center;
+  gap: $spacing-md;
+  padding: $spacing-md;
+  border-radius: $radius-md;
+  background: $bg-primary;
+  border: 1px solid $light;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: $secondary;
+    transform: translateX(5px);
+  }
+
+  .method-icon {
+    width: 60px;
+    height: 60px;
+    @include flex-center;
+    background: $light;
+    border-radius: 50%;
+    color: $primary;
+    
+    svg {
+      width: 30px;
+      height: 30px;
+    }
+  }
+
+  .method-info {
+    h3 {
+      margin-bottom: $spacing-xs;
+      color: $text-primary;
+    }
+
+    p {
+      color: $text-secondary;
+    }
+  }
+}
+
+.contact-form {
+  @include card;
+  background: $bg-secondary;
+  border: 2px solid $light;
+
+  h2 {
+    margin-bottom: $spacing-lg;
+    color: $primary;
+  }
+
+  .form-group {
+    margin-bottom: $spacing-md;
+
+    label {
+      display: block;
+      margin-bottom: $spacing-xs;
+      font-weight: 500;
+      color: $text-primary;
+    }
+
+    input,
+    textarea {
+      width: 100%;
+      padding: $spacing-sm;
+      border: 2px solid $light;
+      border-radius: $radius-md;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.2s ease;
+      background: $bg-primary;
+
+      &:focus {
+        outline: none;
+        border-color: $primary;
+      }
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+  }
+
+  button {
+    width: 100%;
+  }
+}
